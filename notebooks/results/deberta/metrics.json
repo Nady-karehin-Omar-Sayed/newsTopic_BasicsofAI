@@ -1,0 +1,16 @@
+{
+    "model": "DeBERTa-v3-small",
+    "model_id": "microsoft/deberta-v3-small",
+    "test_accuracy": 0.9468421052631579,
+    "test_macro_precision": 0.9471333117579008,
+    "test_macro_recall": 0.9468421052631579,
+    "test_macro_f1": 0.9468513070125231,
+    "model_size_mb": 549.2704181671143,
+    "single_example_latency_ms": 13.265617400005189,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 3,
+    "batch_size": 8,
+    "training_time_minutes": 127.16733121805001
+}

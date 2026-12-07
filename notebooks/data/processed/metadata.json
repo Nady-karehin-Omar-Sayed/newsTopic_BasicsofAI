@@ -1,0 +1,17 @@
+{
+  "dataset": "ag_news",
+  "source": "https://huggingface.co/datasets/fancyzhx/ag_news",
+  "seed": 42,
+  "split": "90% train / 10% validation from official train; official test untouched",
+  "label_names": {
+    "0": "World",
+    "1": "Sports",
+    "2": "Business",
+    "3": "Sci/Tech"
+  },
+  "rows": {
+    "train": 108000,
+    "validation": 12000,
+    "test": 7600
+  }
+}
