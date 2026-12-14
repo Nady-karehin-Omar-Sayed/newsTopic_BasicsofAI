@@ -1,0 +1,16 @@
+{
+    "model": "MiniLM-L12-H384-uncased",
+    "model_id": "microsoft/MiniLM-L12-H384-uncased",
+    "test_accuracy": 0.9455263157894737,
+    "test_macro_precision": 0.9457120280046281,
+    "test_macro_recall": 0.9455263157894737,
+    "test_macro_f1": 0.9454965081694338,
+    "model_size_mb": 127.9713544845581,
+    "single_example_latency_ms": 7.984334500012362,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 3,
+    "batch_size": 32,
+    "training_time_minutes": 44.20675373861666
+}
