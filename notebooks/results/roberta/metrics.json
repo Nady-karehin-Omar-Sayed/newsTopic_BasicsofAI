@@ -1,0 +1,16 @@
+{
+    "model": "RoBERTa-base",
+    "model_id": "FacebookAI/roberta-base",
+    "test_accuracy": 0.9511842105263157,
+    "test_macro_precision": 0.9512185867333803,
+    "test_macro_recall": 0.9511842105263157,
+    "test_macro_f1": 0.9511641240655107,
+    "model_size_mb": 478.9204273223877,
+    "single_example_latency_ms": 8.519412133197571,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 3,
+    "batch_size": 8,
+    "training_time_minutes": 166.95323348616668
+}
