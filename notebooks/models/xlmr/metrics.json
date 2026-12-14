@@ -1,0 +1,17 @@
+{
+    "model": "XLM-R (xlm-roberta-base)",
+    "model_id": "FacebookAI/xlm-roberta-base",
+    "test_accuracy": 0.9444736842105264,
+    "test_macro_precision": 0.9446089815553045,
+    "test_macro_recall": 0.9444736842105262,
+    "test_macro_f1": 0.9444093072206043,
+    "num_parameters": 278046724,
+    "model_size_mb": 0.0,
+    "single_example_latency_ms": 18.772271133457252,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 2,
+    "batch_size": 8,
+    "training_time_minutes": 78.36437039778335
+}
