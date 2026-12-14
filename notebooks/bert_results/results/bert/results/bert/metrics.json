@@ -1,0 +1,16 @@
+{
+    "model": "BERT-base",
+    "model_id": "bert-base-uncased",
+    "test_accuracy": 0.8860526315789473,
+    "test_macro_precision": 0.8967314469642074,
+    "test_macro_recall": 0.8860526315789473,
+    "test_macro_f1": 0.8857333349921701,
+    "model_size_mb": 418.36066818237305,
+    "single_example_latency_ms": 8.682838833192363,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 3,
+    "batch_size": 16,
+    "training_time_minutes": 0.0282382592166717
+}
