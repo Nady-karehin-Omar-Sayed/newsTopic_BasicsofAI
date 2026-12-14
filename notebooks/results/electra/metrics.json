@@ -1,0 +1,16 @@
+{
+    "model": "ELECTRA-base",
+    "model_id": "google/electra-base-discriminator",
+    "test_accuracy": 0.9439473684210526,
+    "test_macro_precision": 0.9439461791127056,
+    "test_macro_recall": 0.9439473684210526,
+    "test_macro_f1": 0.9438891072668711,
+    "model_size_mb": 418.36147022247314,
+    "single_example_latency_ms": 8.059754766569919,
+    "device": "cuda",
+    "seed": 42,
+    "max_length": 256,
+    "epochs": 3,
+    "batch_size": 8,
+    "training_time_minutes": 165.35543804948335
+}
